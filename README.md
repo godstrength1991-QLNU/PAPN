@@ -124,10 +124,6 @@ python train_papn.py --epochs 150 --seed 42
 Evaluation reports CRPS, 90% prediction-interval coverage and mean width,
 Winkler score, and point RMSE, both before and after conformal calibration.
 
-## Citation
-
-If you use this code, please cite the associated paper (details to be added
-upon publication).
 
 ## License
 
