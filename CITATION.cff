@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "PAPN and CA-PAPN: probabilistic forecasting of agricultural reservoir storage"
+version: 2.0.0
+date-released: 2026-12-08
+license: MIT
+repository-code: "https://github.com/godstrength1991-QLNU/PAPN"
+doi: 10.5281/zenodo.22169712
+authors:
+  - family-names: Gao
+    given-names: Qiang
+    orcid: "https://orcid.org/0009-0004-5659-2110"
+    affiliation: "Department of AI Convergence, Kunsan National University"
+  - family-names: Yang
+    given-names: Hyunho
+    orcid: "https://orcid.org/0009-0007-4357-1582"
+    affiliation: "Department of AI Convergence, Kunsan National University"

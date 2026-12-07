@@ -1,0 +1,37 @@
+model,horizon,below_q05 (nominal 0.05),below_q50 (nominal 0.50),above_q95 (nominal 0.05)
+Persistence (point),1,0.184,0.184,0.140
+Persistence (point),5,0.256,0.256,0.211
+Persistence (point),10,0.275,0.275,0.242
+Persistence (point),15,0.286,0.286,0.262
+Persistence (point),20,0.294,0.294,0.279
+Persistence (point),30,0.304,0.304,0.307
+Dressed persistence (horizon x month),1,0.053,0.184,0.046
+Dressed persistence (horizon x month),5,0.055,0.256,0.041
+Dressed persistence (horizon x month),10,0.058,0.264,0.039
+Dressed persistence (horizon x month),15,0.060,0.265,0.036
+Dressed persistence (horizon x month),20,0.058,0.269,0.037
+Dressed persistence (horizon x month),30,0.045,0.294,0.030
+PAPN,1,0.065,0.387,0.046
+PAPN,5,0.045,0.399,0.047
+PAPN,10,0.033,0.412,0.043
+PAPN,15,0.033,0.436,0.040
+PAPN,20,0.035,0.457,0.036
+PAPN,30,0.036,0.454,0.017
+PAPN + season,1,0.071,0.346,0.050
+PAPN + season,5,0.062,0.380,0.050
+PAPN + season,10,0.052,0.409,0.045
+PAPN + season,15,0.050,0.414,0.045
+PAPN + season,20,0.049,0.415,0.040
+PAPN + season,30,0.042,0.420,0.029
+PAPN climatology-anchored,1,0.075,0.408,0.053
+PAPN climatology-anchored,5,0.072,0.401,0.040
+PAPN climatology-anchored,10,0.074,0.402,0.026
+PAPN climatology-anchored,15,0.072,0.392,0.023
+PAPN climatology-anchored,20,0.072,0.405,0.021
+PAPN climatology-anchored,30,0.065,0.406,0.016
+Q-Transformer (paper size),1,0.047,0.405,0.059
+Q-Transformer (paper size),5,0.042,0.406,0.057
+Q-Transformer (paper size),10,0.044,0.413,0.058
+Q-Transformer (paper size),15,0.045,0.417,0.057
+Q-Transformer (paper size),20,0.046,0.421,0.052
+Q-Transformer (paper size),30,0.042,0.430,0.047
